@@ -94,7 +94,12 @@ g.	Изучите сведения о версии ОС Cisco IOS на комм�
 ```
 Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 15.0(2)SE4, RELEASE SOFTWARE (fc1)
 ```
-
+### Как называется файл образа системы?
+*Файл образа системы называется c2960-lanbasek9-mz.150-2.SE4.bin.*
+*Это указано в строке:*
+```
+System image file is "flash:c2960-lanbasek9-mz.150-2.SE4.bin"
+```
 
 
 
