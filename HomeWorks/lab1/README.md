@@ -100,6 +100,17 @@ Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 15.0(2)SE4, RELE
 ```
 System image file is "flash:c2960-lanbasek9-mz.150-2.SE4.bin"
 ```
+### Интерфейс включен или выключен?
+*порт FastEthernet0/6 административно отключен (на нем стоит команда shutdown)*
+
+### Что нужно сделать, чтобы включить интерфейс? 
+*Switch(config-if)# no shutdown*
+
+h.	Изучите флеш-память.
+Выполните одну из следующих команд, чтобы изучить содержимое флеш-каталога.
+Switch# show flash 
+
+
 
 
 
