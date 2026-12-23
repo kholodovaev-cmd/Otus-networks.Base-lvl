@@ -107,4 +107,13 @@ b.	Подключитесь к коммутаторам S1 и S2 через ко
 
 **Шаг 2. Просмотрите таблицу МАС-адресов коммутатора.**
 
+*На этом моменте я углядела, что до сих пор не переименовала коммутаторы.*
+```
+Switch> enable
+Switch# configure terminal
+Switch(config)# hostname s1
+s1(config)# end
+s1# copy running-config startup-config
+```
 
+*C s2 было проделано то же самое*
