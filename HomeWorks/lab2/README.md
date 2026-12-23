@@ -21,9 +21,20 @@
 
 **Шаг 4. Настройте базовые параметры каждого коммутатора.**
 
-a.	Настройте имена устройств в соответствии с топологией.
-b.	Настройте IP-адреса, как указано в таблице адресации.
-c.	Назначьте cisco в качестве паролей консоли и VTY.
+*a.	Настройте имена устройств в соответствии с топологией.*
+*b.	Настройте IP-адреса, как указано в таблице адресации.*
+```
+Switch> enable
+Switch# configure terminal
+Switch(config)# interface vlan 1
+Switch(config-if)# ip address 192.168.1.11 255.255.255.0
+Switch(config-if)# no shutdown
+Switch(config-if)# exit
+Switch(config)# end
+Switch# copy running-config startup-config
+```
+![](lab2_2.png)
+*c.	Назначьте cisco в качестве паролей консоли и VTY.*
 d.	Назначьте class в качестве пароля доступа к привилегированному режиму EXEC.
 
 
