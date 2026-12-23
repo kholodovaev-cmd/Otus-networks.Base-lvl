@@ -44,6 +44,23 @@ Switch# copy running-config startup-config
 ![](lab2_2.png)
 
 c.	Назначьте cisco в качестве паролей консоли и VTY.
+```
+Switch> enable
+Switch# configure terminal
+
+Switch(config)# line console 0
+Switch(config-line)# password cisco
+Switch(config-line)# login
+Switch(config-line)# exit
+
+Switch(config)# line vty 0 4
+Switch(config-line)# password cisco
+Switch(config-line)# login
+Switch(config-line)# exit
+
+Switch(config)# end
+Switch# copy running-config startup-config
+```
 
 d.	Назначьте class в качестве пароля доступа к привилегированному режиму EXEC.
 
