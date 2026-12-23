@@ -63,6 +63,14 @@ Switch# copy running-config startup-config
 ```
 
 d.	Назначьте class в качестве пароля доступа к привилегированному режиму EXEC.
+```
+Switch> enable
+Switch# configure terminal
 
+Switch(config)# enable secret class
+
+Switch(config)# end
+Switch# copy running-config startup-config
+```
 
 ### Часть 2. Изучение таблицы МАС-адресов коммутатора
