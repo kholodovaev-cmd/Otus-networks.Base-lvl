@@ -61,5 +61,19 @@ b.	Введите команду show ipv6 interface brief, чтобы пров�
 
 ![](lab4_1.png)
 
+c.	Чтобы обеспечить соответствие локальных адресов канала индивидуальному адресу, вручную введите локальные адреса канала на каждом интерфейсе Ethernet на R1.
+
+```
+R1# configure terminal
+R1(config)# interface GigabitEthernet0/0/0
+R1(config-if)# ipv6 address fe80::1 link-local
+R1(config-if)# exit
+R1(config)# interface GigabitEthernet0/0/1
+R1(config-if)# ipv6 address fe80::1 link-local
+R1(config-if)# end
+```
+
+
+
 
 
