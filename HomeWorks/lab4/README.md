@@ -114,7 +114,7 @@ S1# copy running-config startup-config
 
 b.	Проверьте правильность назначения IPv6-адресов интерфейсу управления с помощью команды show ipv6 interface vlan1.
 
-
+![](lab4_5.png)
 
 
 
