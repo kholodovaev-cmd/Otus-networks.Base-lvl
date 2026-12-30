@@ -102,6 +102,16 @@ FF02::2 и начал отправлять сообщения  по проток
 
 a.	Назначьте адрес IPv6 для S1. Также назначьте этому интерфейсу локальный адрес канала fe80::b.
 
+```
+S1# configure terminal
+S1(config)# interface vlan 1
+S1(config-if)# ipv6 address 2001:db8:acad:1::b/64
+S1(config-if)# ipv6 address fe80::b link-local
+S1(config-if)# no shutdown
+S1(config-if)# end
+S1# copy running-config startup-config
+```
+
 b.	Проверьте правильность назначения IPv6-адресов интерфейсу управления с помощью команды show ipv6 interface vlan1.
 
 
