@@ -11,13 +11,14 @@
 | PC-B             | NIC            | 2001:db8:acad:a::3       | SLACC                 | 64	                |  fe80::1           |
 
 
-## Задачи ##
+## Задачи: ##
 ### Часть 1. Настройка топологии и конфигурация основных параметров маршрутизатора и коммутатора ###
 
 ### Часть 2. Ручная настройка IPv6-адресов ###
 
 ### Часть 3. Проверка сквозного соединения ###
 
+## Решение: ##
 
 ### Часть 1. Настройка топологии и конфигурация основных параметров маршрутизатора и коммутатора ###
 
@@ -32,4 +33,33 @@
 Назначьте имя хоста и настройте основные параметры устройства.
 
 ![](lab4_1_1.png)
+
+### Часть 2. Ручная настройка IPv6-адресов ### 
+
+a.	Назначьте глобальные индивидуальные IPv6-адреса, указанные в таблице адресации обоим интерфейсам Ethernet на R1.
+
+```
+R1# configure terminal
+R1(config)# ipv6 unicast-routing
+R1(config)# interface GigabitEthernet0/0/0
+R1(config-if)# ipv6 address 2001:db8:acad:a::1/64
+R1(config-if)# no shutdown
+R1(config-if)# end
+R1# copy running-config startup-config
+```
+
+```
+R1# configure terminal
+R1(config)# ipv6 unicast-routing
+R1(config)# interface GigabitEthernet0/0/1
+R1(config-if)# ipv6 address 2001:db8:acad:1::1/64
+R1(config-if)# no shutdown
+R1(config-if)# end
+R1# copy running-config startup-config
+```
+b.	Введите команду show ipv6 interface brief, чтобы проверить, назначен ли каждому интерфейсу корректный индивидуальный IPv6-адрес.
+
+![](lab4_1.png)
+
+
 
