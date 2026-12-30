@@ -72,7 +72,9 @@ R1(config)# interface GigabitEthernet0/0/1
 R1(config-if)# ipv6 address fe80::1 link-local
 R1(config-if)# end
 ```
+d.	Используйте выбранную команду, чтобы убедиться, что локальный адрес связи изменен на fe80::1.  
 
+![](lab4_2.png)
 
 
 
